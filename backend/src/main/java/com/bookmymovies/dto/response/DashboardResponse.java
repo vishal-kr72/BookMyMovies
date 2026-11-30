@@ -5,9 +5,8 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-/**
- * Dashboard statistics for admin panel.
- */
+import java.math.BigDecimal;
+
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -21,5 +20,5 @@ public class DashboardResponse {
     private Long confirmedBookings;
     private Long pendingBookings;
     private Long cancelledBookings;
-    private Double totalRevenue;
+    private BigDecimal totalRevenue;
 }
